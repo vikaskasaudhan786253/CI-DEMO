@@ -4,7 +4,7 @@ from app import add, sub, mul
 class TestMathFunction(unittest.TestCase):
 
     def test_add(self):
-        self.assertEqual(add(4, 5), 5)
+        self.assertEqual(add(4, 5), 9)
         self.assertEqual(add(1, -1), 0)
 
 
